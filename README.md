@@ -15,6 +15,12 @@ Then open <http://localhost:8000>.
 
 The site is already static, so GitHub Pages can serve it as-is.
 
+> **Upload the whole folder, not just `index.html`.** The page needs
+> `assets/style.css` and `assets/app.js` to look and behave correctly. If they
+> are missing, GitHub Pages will show plain, unstyled HTML. When using GitHub's
+> web uploader, drag in `index.html`, the entire `assets/` folder and
+> `.nojekyll` together.
+
 1. Put the contents of this folder in a repository (the folder itself can be the repo root).
 2. Commit and push to GitHub.
 3. In the repository, open **Settings → Pages**.
